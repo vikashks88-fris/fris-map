@@ -1,2 +1,2 @@
-# fris-HAZARIBAGH WEST
+# FRIS-HAZARIBAGH WEST
 For forest resilience information system 
